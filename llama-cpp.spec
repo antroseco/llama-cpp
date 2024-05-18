@@ -258,6 +258,10 @@ rm %{buildroot}%{_bindir}/convert*.py
 %endif
 
 %changelog
+* Sat May 18 2024 Mohammadreza Hendiani <man2dev@fedoraproject.org> - b2879-1
+- Update to b2879 (required by llama-cpp-python-0.2.75)
+- added dependancies based .github/workflows/server.yml (for ubuntu) in upstream and cmake logs
+
 * Fri May 17 2024 Mohammadreza Hendiani <man2dev@fedoraproject.org> - b2619-1
 - Update to b2619 (required by llama-cpp-python-0.2.75)
 - fixed build bugs
