@@ -133,9 +133,7 @@ cd -
 %endif
 
 %cmake \
-    -DGIT_DISCOVERY_ACROSS_FILESYSTEM=true \
     -DCMAKE_INSTALL_LIBDIR=%{_lib} \
-    -DCMAKE_INSTALL_BINDIR=%{_bin} \
     -DLLAMA_AVX=OFF \
     -DLLAMA_AVX2=OFF \
     -DLLAMA_AVX512=OFF \
