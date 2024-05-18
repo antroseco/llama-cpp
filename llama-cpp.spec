@@ -36,6 +36,11 @@ ExclusiveArch:  x86_64 aarch64
 BuildRequires:  cmake
 BuildRequires:  sed
 BuildRequires:  git
+BuildRequires:  xxd
+BuildRequires:  curl
+BuildRequires:  libcurl-devel
+BuildRequires:  wget
+BuildRequires:  langpacks-en
 BuildRequires:  ccache
 BuildRequires:  gcc-c++
 %if %{with examples}
