@@ -24,7 +24,7 @@ Name:           llama-cpp
 # This is the main license
 
 License:        MIT AND Apache-2.0 AND LicenseRef-Fedora-Public-Domain
-Version:        b2619
+Version:        b2879
 Release:        1%{?dist}
 
 URL:            https://github.com/ggerganov/llama.cpp
@@ -135,7 +135,7 @@ cd -
 %cmake \
     -DGIT_DISCOVERY_ACROSS_FILESYSTEM=true \
     -DCMAKE_INSTALL_LIBDIR=%{_lib} \
-    -DCMAKE_INSTALL_BIBDIR=%{_bin} \
+    -DCMAKE_INSTALL_BINDIR=%{_bin} \
     -DLLAMA_AVX=OFF \
     -DLLAMA_AVX2=OFF \
     -DLLAMA_AVX512=OFF \
