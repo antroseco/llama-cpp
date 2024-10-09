@@ -35,7 +35,7 @@ Name:           llama-cpp
 # This is the main license
 
 License:        MIT AND Apache-2.0 AND LicenseRef-Fedora-Public-Domain
-Version:        b3837
+Version:        b3902
 Release:        %autorelease
 
 URL:            https://github.com/ggerganov/llama.cpp
@@ -195,6 +195,7 @@ rm %{buildroot}%{_bindir}/convert*.py
 %{_includedir}/llama.h
 %{_libdir}/libllama.so
 %{_libdir}/libggml.so
+%{_libdir}/libggml.so.
 %{_libdir}/cmake/llama/*.cmake
 %{_exec_prefix}/lib/pkgconfig/llama.pc
 
