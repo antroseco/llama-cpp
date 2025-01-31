@@ -40,10 +40,11 @@ License:        MIT AND Apache-2.0 AND LicenseRef-Fedora-Public-Domain
 Version:        b4094
 Release:        %autorelease
 
+# 32-bit x86 is no longer full architecture in Fedora
+ExcludeArch: %{ix86}
+
 URL:            https://github.com/ggerganov/llama.cpp
 Source0:        %{url}/archive/%{version}.tar.gz#/llama.cpp-%{version}.tar.gz
-
-ExclusiveArch:  x86_64 aarch64
 
 %ifarch x86_64
 %bcond_without rocm
