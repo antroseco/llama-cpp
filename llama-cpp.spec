@@ -37,7 +37,7 @@ Name:           llama-cpp
 # This is the main license
 
 License:        MIT AND Apache-2.0 AND LicenseRef-Fedora-Public-Domain
-Version:        b4580
+Version:	b5943
 Release:        %autorelease
 
 URL:            https://github.com/ggerganov/llama.cpp
