@@ -37,7 +37,7 @@ Name:           llama-cpp
 # This is the main license
 
 License:        MIT AND Apache-2.0 AND LicenseRef-Fedora-Public-Domain
-Version:        b8064
+Version:        b9070
 Release:        %autorelease
 
 URL:            https://github.com/ggerganov/llama.cpp
@@ -231,6 +231,7 @@ export LD_LIBRARY_PATH=$PWD/%{_vpath_builddir}/bin
 
 %files
 %license LICENSE
+%{_libdir}/libllama-common.so.*
 %{_libdir}/libllama.so.*
 %{_libdir}/libmtmd.so.*
 %{_libdir}/libggml.so.*
@@ -244,14 +245,17 @@ export LD_LIBRARY_PATH=$PWD/%{_vpath_builddir}/bin
 %{_bindir}/llama-cli
 %{_bindir}/llama-completion
 %{_bindir}/llama-cvector-generator
+%{_bindir}/llama-debug-template-parser
 %{_bindir}/llama-export-lora
 %{_bindir}/llama-fit-params
 %{_bindir}/llama-gguf-split
 %{_bindir}/llama-imatrix
 %{_bindir}/llama-mtmd-cli
 %{_bindir}/llama-perplexity
+%{_bindir}/llama-results
 %{_bindir}/llama-quantize
 %{_bindir}/llama-server
+%{_bindir}/llama-template-analysis
 %{_bindir}/llama-tokenize
 %{_bindir}/llama-tts
 
@@ -263,6 +267,7 @@ export LD_LIBRARY_PATH=$PWD/%{_vpath_builddir}/bin
 %{_includedir}/ggml*.h
 %{_includedir}/llama*.h
 %{_includedir}/mtmd*.h
+%{_libdir}/libllama-common.so
 %{_libdir}/libllama.so
 %{_libdir}/libmtmd.so
 %{_libdir}/libggml.so
